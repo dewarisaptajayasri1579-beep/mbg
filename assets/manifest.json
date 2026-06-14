@@ -1,0 +1,42 @@
+{
+  "name": "Makan Bergizi Gratis - Kaizen Indonesia Foundation",
+  "short_name": "MBG Kaizen",
+  "description": "Aplikasi Makan Bergizi Gratis - Program Badan Gizi Nasional bersama Kaizen Indonesia Foundation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0ea5e9",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "id",
+  "categories": ["food", "health", "education"],
+  "icons": [
+    {
+      "src": "/logo_bgn.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo_bgn.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Menu Makanan",
+      "short_name": "Menu",
+      "url": "/?tab=menu",
+      "icons": [{ "src": "/logo_bgn.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "Scan QRIS",
+      "short_name": "QRIS",
+      "url": "/?tab=scan",
+      "icons": [{ "src": "/logo_bgn.png", "sizes": "512x512" }]
+    }
+  ]
+}

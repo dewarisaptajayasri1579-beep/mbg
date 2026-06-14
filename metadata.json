@@ -1,0 +1,10 @@
+{
+  "name": "Makan Bergizi Gratis - Kaizen",
+  "description": "Aplikasi Kantin Sekolah Makan Bergizi Gratis - Kaizen Indonesia Foundation",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

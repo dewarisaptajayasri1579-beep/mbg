@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Custom palette matching the Kaizen Hijau Foundation & Badan Gizi Nasional premium colors */
+  --color-kaizen-teal: #0ea5e9; /* Sky blue/teal base */
+  --color-kaizen-deep: #0369a1; /* Deep navy/blue */
+  --color-kaizen-green: #22c55e; /* Green for food / safety foundation */
+  --color-kaizen-amber: #f59e0b; /* Warm active yellow button */
+  --color-kaizen-soft: #f0fdf4; /* Very soft light green-teal gradient bg */
+}
+
+/* Base custom styling for premium feeling */
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Clean custom scrollbar for better PWA user experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
