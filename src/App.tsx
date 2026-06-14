@@ -52,7 +52,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen w-full bg-slate-900 flex items-center justify-center font-sans antialiased text-slate-900 overflow-hidden relative selection:bg-sky-500 selection:text-white">
+    <div className="min-h-[100dvh] w-full bg-slate-900 flex items-center justify-center font-sans antialiased text-slate-900 overflow-hidden relative selection:bg-sky-500 selection:text-white">
       {/* Decorative full ambient background that looks spectacular */}
       <div className="absolute inset-0 bg-radial-at-bl from-slate-950 via-slate-900 to-sky-950 opacity-90 select-none pointer-events-none" />
       
@@ -63,7 +63,7 @@ export default function App() {
 
       {/* Main simulated device frame layout representing a real high-fidelity smartphone design */}
       <div 
-        className="relative w-full max-w-sm h-full max-h-screen md:max-h-[880px] md:h-[840px] md:rounded-[40px] md:border-[12px] md:border-slate-800 md:shadow-2xl overflow-hidden bg-white flex flex-col justify-between z-10"
+        className="relative w-full max-w-sm h-[100dvh] md:max-h-[880px] md:h-[840px] md:rounded-[40px] md:border-[12px] md:border-slate-800 md:shadow-2xl overflow-hidden bg-white flex flex-col justify-between z-10"
         id="device-frame"
       >
         {/* Dynamic Screen Router */}

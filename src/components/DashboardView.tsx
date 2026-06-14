@@ -922,7 +922,7 @@ export default function DashboardView({ currentUser: initialUser, onLogout }: Da
         </main>
 
         {/* COMPACT FLOATING BAR NAVIGATION BOTTOM TABS */}
-        <nav className="sticky bottom-0 bg-white border-t border-slate-100 px-3 py-2 grid grid-cols-5 gap-0.5 z-40" id="bottom-pwa-navbar">
+        <nav className="sticky bottom-0 bg-white border-t border-slate-100 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] grid grid-cols-5 gap-0.5 z-40" id="bottom-pwa-navbar">
           {/* TAB 1: BERANDA */}
           <button
             onClick={() => { setActiveTab('home'); setSettingsOpen(false); }}

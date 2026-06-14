@@ -15,10 +15,17 @@
 }
 
 /* Base custom styling for premium feeling */
-body {
+html, body {
   font-family: var(--font-sans);
   background-color: #f8fafc;
   color: #0f172a;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden; /* Prevent body scroll bounce on mobile PWA */
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 /* Clean custom scrollbar for better PWA user experience */
